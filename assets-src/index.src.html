@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Douce Douce · Carolinaria, cafeteria e confeitaria no Parque das Nações, Santo André</title>
+<meta name="description" content="A melhor carolina do mundo, na Rua Bélgica, 18, Parque das Nações, Santo André. Cafeteria e confeitaria de segunda a sábado e café colonial aos sábados. Reserve o sábado e encomende carolinas e bolos pelo WhatsApp.">
+{{ROBOTS}}
+<link rel="canonical" href="{{SITE}}">
+<meta name="theme-color" content="#3A2317">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Douce Douce">
+<meta property="og:title" content="Douce Douce · A melhor carolina do mundo, em Santo André">
+<meta property="og:description" content="Carolinaria, cafeteria e confeitaria no Parque das Nações. Café colonial aos sábados. Reserva e encomendas pelo WhatsApp.">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:image" content="{{SITE}}og-image.jpg?v={{OG_VER}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo da Douce Douce Carolinaria e carolinas cobertas de chocolate branco">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{SITE}}og-image.jpg?v={{OG_VER}}">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lustria&family=Marcellus+SC&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": ["Bakery", "CafeOrCoffeeShop"],
+ "name": "Douce Douce",
+ "alternateName": "Douce Douce Gourmet",
+ "slogan": "A melhor carolina do mundo",
+ "url": "{{SITE}}",
+ "logo": "{{SITE}}logo.svg",
+ "image": "{{SITE}}og-image.jpg",
+ "telephone": "+55 11 2866-7506",
+ "address": {"@type": "PostalAddress", "streetAddress": "Rua Bélgica, 18", "addressLocality": "Santo André", "addressRegion": "SP", "postalCode": "09210-030", "addressCountry": "BR"},
+ "areaServed": "Parque das Nações, Santo André",
+ "servesCuisine": ["Carolinas", "Bolos", "Café da manhã", "Café colonial"],
+ "openingHoursSpecification": [
+  {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "07:30", "closes": "19:00"}
+ ],
+ "sameAs": ["https://www.instagram.com/doucedoucegourmet/"]
+}
+</script>
+<style>
+:root{
+ --ouro:#B98C37; --ouro-t:#86601F; --ouro-claro:#E9CF97;
+ --creme:#FBF6EC; --renda:#FFFDF8; --linha:#E7D9BF;
+ --choco:#3A2317; --choco-2:#5A3A27; --suave:#6A5343;
+ --rosa:#B92A63; --rosa-claro:#F8E3EA;
+ --raio:18px; --max:1160px;
+ --serif:"Lustria",Georgia,serif; --caps:"Marcellus SC",Georgia,serif; --sans:"Mulish",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--renda);color:var(--choco);font:400 17px/1.6 var(--sans)}
+[hidden]{display:none!important}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--rosa);outline-offset:3px;border-radius:6px}
+.w{width:min(var(--max),100% - 40px);margin-inline:auto}
+.k{font-family:var(--caps);letter-spacing:.14em;font-size:.88rem;color:var(--ouro-t)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:800 1rem var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-1px)}
+.b1{background:var(--choco);color:var(--renda)}
+.b1:hover{background:var(--choco-2)}
+.b2{border-color:var(--choco);color:var(--choco);background:transparent}
+.b3{background:var(--rosa);color:#fff}
+.b3:hover{background:#9E2153}
+.bf{display:inline-block;width:30px;height:30px;color:var(--ouro)}
+.bf svg{width:100%;height:100%}
+
+/* faixa do dia */
+.hoje{background:var(--choco);color:var(--creme);font-size:.92rem}
+.hoje .w{display:flex;gap:10px;align-items:center;justify-content:center;min-height:40px;padding:6px 0;text-align:center}
+.hoje i{width:9px;height:9px;border-radius:50%;background:#8FCB7E;flex:none}
+.hoje i.off{background:#E39A9A}
+
+/* cabeçalho */
+header{background:var(--renda);border-bottom:1px solid var(--linha);position:sticky;top:0;z-index:20}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marca svg{width:58px;height:58px;flex:none}
+.marca b{font:400 1.35rem/1 var(--serif);color:var(--ouro-t)}
+.marca small{display:block;font:400 .72rem/1.4 var(--caps);letter-spacing:.2em;color:var(--suave);margin-top:4px}
+nav{display:flex;gap:26px;align-items:center}
+nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:10px 0}
+nav a:hover{color:var(--ouro-t)}
+nav .btn{min-height:44px;padding:0 18px;font-size:.92rem}
+
+/* renda: borda de toalha entre seções */
+.renda{height:20px;background:
+ radial-gradient(circle at 12px 6px,var(--baixo) 2.4px,transparent 3px) 0 0/24px 20px repeat-x,
+ radial-gradient(circle at 12px 0,var(--cima) 12px,transparent 12.6px) 0 0/24px 20px repeat-x,
+ var(--baixo)}
+
+/* topo */
+.hero{background:var(--creme);padding:56px 0 46px}
+.hero .w{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.hero .w>*{min-width:0}
+.hero h1{font-size:clamp(2.7rem,6.2vw,4.9rem);margin:14px 0 20px;color:var(--choco)}
+.hero h1 em{font-style:normal;color:var(--ouro-t)}
+.hero p.lead{font-size:1.14rem;max-width:34em;color:var(--choco-2)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.selos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:.95rem;color:var(--suave)}
+.selos span{display:inline-flex;align-items:center;gap:8px}
+.selos svg{width:18px;height:18px;color:var(--ouro)}
+.selos b{color:var(--choco)}
+.janela{position:relative;justify-self:end;width:min(100%,560px)}
+.janela .foto{border-radius:280px 280px 22px 22px/190px 190px 22px 22px;overflow:hidden;aspect-ratio:780/560;border:10px solid var(--renda);outline:1.5px solid var(--ouro);outline-offset:-1px;background:var(--linha)}
+.janela .foto img{width:100%;height:100%;object-fit:cover}
+.janela .selo{position:absolute;left:-34px;bottom:34px;width:128px;height:128px;border-radius:50%;background:#fff;padding:2px;box-shadow:0 10px 24px rgba(58,35,23,.16)}
+.janela .selo svg{width:100%;height:100%}
+
+/* a carolina */
+.carol{padding:70px 0 80px;background:var(--renda)}
+.carol .tit{display:flex;align-items:end;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:28px}
+.carol h2{font-size:clamp(2rem,4.4vw,3.2rem);max-width:15em}
+.carol .tit p{max-width:30em;color:var(--suave)}
+.faixa{border-radius:var(--raio);overflow:hidden;aspect-ratio:1200/492;background:var(--linha)}
+.faixa img{width:100%;height:100%;object-fit:cover}
+.fatos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid var(--linha)}
+.fatos>div{padding:26px 26px 6px 0;min-width:0}
+.fatos>div+div{padding-left:26px;border-left:1px solid var(--linha)}
+.fatos b{display:block;font:400 clamp(2.1rem,4vw,2.9rem)/1 var(--serif);color:var(--ouro-t);margin-bottom:10px}
+.fatos p{color:var(--choco-2)}
+.fatos small{display:block;margin-top:8px;color:var(--suave);font-size:.84rem}
+
+/* sábado */
+.sab{background:var(--choco);color:var(--creme);padding:72px 0 84px}
+.sab .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start}
+.sab .w>*{min-width:0}
+.sab .k{color:var(--ouro-claro)}
+.sab h2{font-size:clamp(2.2rem,5vw,3.5rem);margin:12px 0 16px;color:#fff}
+.sab .sub{color:#EADFCF;font-size:1.06rem}
+.mesa{display:grid;grid-template-columns:150px 1fr;gap:22px;margin-top:30px;align-items:start}
+.mesa img{border-radius:14px;width:150px;height:267px;object-fit:cover;border:1px solid rgba(233,207,151,.4)}
+.mesa h3{font:400 .9rem var(--caps);letter-spacing:.14em;color:var(--ouro-claro);margin:0 0 8px}
+.mesa ul{margin:0 0 18px;padding:0;list-style:none;color:#F3EADC;font-size:.96rem;line-height:1.5}
+.mesa li{padding-left:16px;position:relative}
+.mesa li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--ouro)}
+.regras{margin-top:6px;display:grid;gap:8px;font-size:.95rem;color:#EADFCF}
+.regras div{display:flex;gap:12px;align-items:flex-start}
+.regras svg{width:22px;height:22px;flex:none;color:var(--ouro-claro);margin-top:2px}
+.regras b{color:#fff}
+.plano{background:var(--renda);color:var(--choco);border-radius:22px;padding:30px;position:relative}
+.plano::before{content:"";position:absolute;inset:8px;border:1px dashed var(--linha);border-radius:16px;pointer-events:none}
+.plano>*{position:relative}
+.passo{margin-bottom:24px}
+.passo>span{display:flex;align-items:center;gap:10px;font-weight:800;margin-bottom:12px}
+.passo>span i{font:400 .95rem/1 var(--serif);font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--ouro);color:#fff;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:46px;padding:6px 16px;border-radius:14px;border:1.5px solid var(--linha);background:#fff;font:700 .95rem/1.2 var(--sans);color:var(--choco);cursor:pointer;text-align:left}
+.chip small{display:block;font-weight:600;font-size:.78rem;color:var(--suave)}
+.chip[aria-pressed=true]{border-color:var(--choco);background:var(--choco);color:#fff}
+.chip[aria-pressed=true] small{color:var(--ouro-claro)}
+.outra{margin-top:10px}
+.horas{display:grid;gap:8px}
+.opc{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1.5px solid var(--linha);border-radius:14px;background:#fff;cursor:pointer;min-height:46px}
+.opc input{margin:4px 0 0;width:18px;height:18px;accent-color:var(--choco);flex:none}
+.opc small{display:block;color:var(--suave);font-size:.84rem}
+.opc:has(input:checked){border-color:var(--choco)}
+.pessoas{display:grid;gap:8px}
+.pes{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 14px;border:1.5px solid var(--linha);border-radius:14px;background:#fff}
+.pes>div:first-child{min-width:0}
+.pes b{display:block;font-size:.98rem}
+.pes small{color:var(--suave);font-size:.82rem}
+.cont{display:flex;align-items:center;gap:4px;flex:none}
+.cont button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--linha);background:var(--creme);font:700 1.3rem/1 var(--sans);color:var(--choco);cursor:pointer}
+.cont output{min-width:30px;text-align:center;font:400 1.3rem var(--serif)}
+label.campo{display:block;font-weight:700;font-size:.92rem;margin-top:4px}
+.campo input,.campo textarea,.campo select,input.campo{display:block;width:100%;margin-top:6px;min-height:46px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--linha);background:#fff;font:400 1rem var(--sans);color:var(--choco)}
+.campo textarea{min-height:76px;resize:vertical}
+.conta{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;border-top:1px solid var(--linha);padding-top:18px;margin-top:6px}
+.conta span{color:var(--suave);font-size:.92rem}
+.conta strong{font:400 2rem/1 var(--serif);color:var(--choco)}
+.nota{font-size:.82rem;color:var(--suave);margin-top:8px}
+.enviar{width:100%;margin-top:18px}
+.aviso{font-size:.82rem;color:var(--suave);margin-top:10px;text-align:center}
+
+/* encomenda */
+.enc{background:var(--creme);padding:72px 0 84px}
+.enc .cab{max-width:40em;margin-bottom:32px}
+.enc h2{font-size:clamp(2.1rem,4.6vw,3.3rem);margin:12px 0 14px}
+.enc .cab p{color:var(--choco-2)}
+.enc .grade{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+.enc .grade>*{min-width:0}
+.bloco{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:24px;margin-bottom:16px}
+.bloco h3{display:flex;align-items:center;gap:12px;font-size:1.5rem;margin-bottom:14px}
+.bloco h3 svg{width:30px;height:30px;color:var(--ouro);flex:none}
+.linha{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.linha p{color:var(--suave);font-size:.92rem;max-width:22em}
+.bolos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bolos label{display:flex;gap:10px;align-items:center;min-height:50px;padding:8px 14px;border:1.5px solid var(--linha);border-radius:14px;cursor:pointer;font-weight:700;font-size:.95rem}
+.bolos input{width:18px;height:18px;accent-color:var(--choco);flex:none}
+.bolos label:has(input:checked){border-color:var(--choco);background:var(--creme)}
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dois>*{min-width:0}
+.comanda{position:sticky;top:96px}
+.ticket{background:var(--renda);border:1px solid var(--linha);border-radius:6px;padding:26px 24px 22px;font-size:.95rem;position:relative}
+.ticket::before,.ticket::after{content:"";position:absolute;left:0;right:0;height:12px;background:radial-gradient(circle at 8px 0,var(--creme) 6px,transparent 6.6px) 0 0/16px 12px repeat-x}
+.ticket::before{top:-1px}
+.ticket::after{bottom:-1px;transform:scaleY(-1)}
+.ticket .tt{display:flex;align-items:center;gap:12px;border-bottom:1px dashed var(--linha);padding-bottom:14px;margin-bottom:14px}
+.ticket .tt svg{width:54px;height:54px;flex:none}
+.ticket .tt b{font:400 1.25rem var(--serif);display:block}
+.ticket .tt small{color:var(--suave)}
+.ticket dl{margin:0;display:grid;gap:10px}
+.ticket dt{font:400 .78rem var(--caps);letter-spacing:.14em;color:var(--ouro-t)}
+.ticket dd{margin:2px 0 0;font-weight:700;overflow-wrap:anywhere}
+.ticket .vazio{color:var(--suave);font-weight:400}
+.ifood{display:block;margin-top:14px;font-size:.92rem;color:var(--suave);text-align:center}
+.ifood a{font-weight:800;color:var(--rosa)}
+.erro{color:var(--rosa);font-weight:700;font-size:.9rem;margin-top:10px;text-align:center}
+
+/* Bolo Zig */
+.zig{background:var(--rosa-claro);padding:70px 0}
+.zig .w{max-width:820px;text-align:center}
+.zig .bf{width:42px;height:42px;color:var(--rosa)}
+.zig h2{font-size:clamp(1.9rem,4.2vw,2.8rem);margin:14px 0 18px}
+.zig p{font-size:1.1rem;color:var(--choco-2)}
+.zig p+p{margin-top:14px}
+.zig .k{color:var(--rosa)}
+
+/* onde */
+.onde{padding:72px 0 80px;background:var(--renda)}
+.onde .w{display:grid;grid-template-columns:1fr 1fr 300px;gap:40px;align-items:start}
+.onde .w>*{min-width:0}
+.onde h2{font-size:clamp(2rem,4vw,2.9rem);margin:12px 0 18px}
+.end{font-size:1.08rem}
+.end b{display:block;font:400 1.4rem/1.25 var(--serif);margin-bottom:4px}
+.botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.botoes .btn{min-height:46px;padding:0 18px;font-size:.93rem}
+.horario{width:100%;border-collapse:collapse;font-size:.98rem}
+.horario th,.horario td{text-align:left;padding:12px 0;border-bottom:1px solid var(--linha);vertical-align:top}
+.horario th{font-weight:700;padding-right:14px}
+.horario td{color:var(--choco-2)}
+.semana h3{font:400 .9rem var(--caps);letter-spacing:.14em;color:var(--ouro-t);margin:24px 0 8px}
+.semana p{color:var(--choco-2);font-size:.98rem}
+.casinha img{border-radius:160px 160px 18px 18px;width:100%;aspect-ratio:1/1.12;object-fit:cover}
+.casinha p{font-size:.86rem;color:var(--suave);margin-top:10px;text-align:center}
+.prova{display:flex;align-items:center;gap:14px;margin-top:26px;padding:16px 18px;border:1px solid var(--linha);border-radius:16px;background:#fff}
+.prova .n{font:400 2.3rem/1 var(--serif)}
+.prova .st{display:flex;color:var(--ouro);gap:2px}
+.prova .st svg{width:18px;height:18px}
+.prova .meia{display:inline-flex;opacity:.4}
+.prova small{color:var(--suave);font-size:.86rem;display:block}
+
+/* rodapé */
+footer{background:var(--choco);color:#EADFCF;padding:50px 0 30px;font-size:.92rem}
+footer .top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+footer .top svg{width:96px;height:96px}
+footer .top p{max-width:28em}
+footer .top a{color:#fff}
+footer .bx{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(234,223,207,.2);margin-top:28px;padding-top:20px;color:#CDBBA6}
+footer .bx a{color:#fff}
+
+/* barra fixa do celular */
+.barra{display:none}
+@media (max-width:980px){
+ nav a:not(.btn){display:none}
+ .hero .w{grid-template-columns:1fr;gap:40px}
+ .janela{justify-self:center}
+ .sab .w,.enc .grade{grid-template-columns:1fr}
+ .comanda{position:static}
+ .onde .w{grid-template-columns:1fr 1fr}
+ .casinha{grid-column:1/-1;max-width:340px}
+}
+@media (max-width:640px){
+ body{font-size:16px;padding-bottom:78px}
+ .w{width:min(var(--max),100% - 32px)}
+ header .w{min-height:66px}
+ .marca svg{width:48px;height:48px}
+ .marca b{font-size:1.15rem}
+ nav .btn{display:none}
+ .hero{padding:36px 0 40px}
+ .janela{width:100%}
+ .janela .selo{left:-8px;bottom:18px;width:96px;height:96px}
+ .fatos{grid-template-columns:1fr}
+ .fatos>div,.fatos>div+div{padding:20px 0 4px;border-left:0}
+ .fatos>div+div{border-top:1px solid var(--linha)}
+ .faixa{aspect-ratio:16/10}
+ .mesa{grid-template-columns:1fr}
+ .mesa img{width:100%;height:220px}
+ .plano{padding:22px 18px}
+ .bolos,.dois{grid-template-columns:1fr}
+ .bloco{padding:20px 16px}
+ .onde .w{grid-template-columns:1fr}
+ .casinha{max-width:300px;justify-self:center;width:100%}
+ .barra{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--linha)}
+ .barra .btn{min-height:50px;padding:0 10px;font-size:.95rem}
+}
+@media (max-width:360px){
+ .cont button{width:44px;height:44px}
+ .pes{padding-left:10px}
+ .barra .btn{font-size:.88rem}
+}
+[data-rv]{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+[data-rv].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ [data-rv]{opacity:1;transform:none;transition:none}
+ .btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="hoje" aria-live="polite"><div class="w"><i id="hoje-luz" aria-hidden="true"></i><span id="hoje">Segunda a sábado, das 7h30 às 19h. Café colonial aos sábados, das 8h às 12h.</span></div></div>
+
+<header>
+ <div class="w">
+  <a class="marca" href="#topo" aria-label="Douce Douce, início">{{MARCA}}<span><b>Douce Douce</b><small>Carolinaria</small></span></a>
+  <nav aria-label="Seções">
+   <a href="#carolina">A carolina</a>
+   <a href="#sabado">Café colonial</a>
+   <a href="#encomenda">Encomendas</a>
+   <a href="#onde">Onde fica</a>
+   <a class="btn b1" href="#encomenda">{{WA}}Encomendar</a>
+  </nav>
+ </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+ <div class="w">
+  <div>
+   <span class="k">Cafeteria e confeitaria · Parque das Nações, Santo André</span>
+   <h1>A melhor carolina <em>do mundo</em></h1>
+   <p class="lead">Carolinas grandes, de mais de 20 sabores, café da manhã de segunda a sábado e café colonial à vontade aos sábados. Tudo numa casinha na Rua Bélgica, 18.</p>
+   <div class="acoes">
+    <a class="btn b1" href="#encomenda">{{CAROL}}Encomendar carolinas</a>
+    <a class="btn b2" href="#sabado">{{XICARA}}Reservar o sábado</a>
+   </div>
+   <div class="selos">
+    <span>{{STAR}}<b>4,7</b> no Google</span>
+    <span>{{IG}}<b>35 mil</b> seguidores no Instagram</span>
+   </div>
+  </div>
+  <div class="janela">
+   <div class="foto"><img src="img/carolinas-coco-hero.jpg" width="780" height="510" alt="Carolinas da Douce cobertas de chocolate com coco ralado"></div>
+   <div class="selo">{{MARCA}}</div>
+  </div>
+ </div>
+</section>
+<div class="renda" style="--cima:var(--creme);--baixo:var(--renda)" aria-hidden="true"></div>
+
+<section class="carol" id="carolina">
+ <div class="w">
+  <div class="tit" data-rv>
+   <div><span class="k">A carolina da casa</span><h2>Não parece nem um pouco com carolina de padaria</h2></div>
+   <p>É o que os clientes dizem. A carolina da Douce tem um tamanho que foge do padrão e aparece até na mesa do café colonial, em versão mini.</p>
+  </div>
+  <div class="faixa" data-rv><img src="img/carolinas-brancas-faixa.jpg" width="1200" height="492" alt="Bandeja de carolinas cobertas de chocolate branco com farofa crocante" loading="lazy"></div>
+  <div class="fatos">
+   <div data-rv><b>2022, 2023 e 2024</b><p>Eleita a Melhor Carolina de São Paulo três anos seguidos.</p><small>Como a casa conta no Instagram.</small></div>
+   <div data-rv><b>+ de 20</b><p>sabores exclusivos de carolina, com cobertura de chocolate, coco, nozes, granulado e mais.</p></div>
+   <div data-rv><b>4,7</b><p>de nota no Google, e 35 mil seguidores no Instagram.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="renda" style="--cima:var(--renda);--baixo:var(--choco)" aria-hidden="true"></div>
+<section class="sab" id="sabado">
+ <div class="w">
+  <div>
+   <span class="k">Sábado na casinha</span>
+   <h2>Café colonial para comer à vontade</h2>
+   <p class="sub">Todo sábado e feriado, das 8h às 12h. Valor fixo por pessoa, com as bebidas incluídas. Domingo, só em datas especiais.</p>
+   <div class="mesa" data-rv>
+    <img src="img/cafe-colonial.jpg" width="360" height="640" alt="Mesa do café colonial da Douce com pães, cestas e panelas" loading="lazy">
+    <div>
+     <h3>Na mesa</h3>
+     <ul>
+      <li>Pães variados, baguetes e pães doces</li>
+      <li>Frios, manteiga e requeijão</li>
+      <li>Ovos mexidos, bacon e salsicha no molho</li>
+      <li>Pães salgados, bolos e frutas</li>
+      <li>As carolinas da casa, em versão mini</li>
+     </ul>
+     <h3>Para beber</h3>
+     <ul>
+      <li>Café, leite, suco e iogurte</li>
+      <li>Chá gelado e pink lemonade</li>
+     </ul>
+    </div>
+   </div>
+   <div class="regras">
+    <div>{{BF}}<span><b>Crianças até 5 anos</b> não pagam.</span></div>
+    <div>{{BF}}<span><b>De 6 a 10 anos</b> e <b>bariátricos com carteirinha</b> pagam meia.</span></div>
+    <div>{{BF}}<span><b>Reserva só no primeiro horário</b> (8h). Depois, sem reserva, conforme a mesa vaga.</span></div>
+   </div>
+  </div>
+
+  <form class="plano" id="plano" novalidate data-rv>
+   <div class="passo">
+    <span><i>1</i>Qual sábado?</span>
+    <div class="chips" id="sabados" role="group" aria-label="Escolha o sábado"></div>
+    <div class="outra" id="outra-box" hidden><label class="campo">Data do feriado ou da data especial<input type="date" id="outra-data"></label></div>
+   </div>
+   <div class="passo">
+    <span><i>2</i>Que horas vocês chegam?</span>
+    <div class="horas">
+     <label class="opc"><input type="radio" name="hora" value="8h" checked><span><b>8h, primeiro horário</b><small>O único com reserva de mesa.</small></span></label>
+     <label class="opc"><input type="radio" name="hora" value="depois"><span><b>Mais tarde, sem reserva</b><small>Conforme a mesa vaga. Vale perguntar antes.</small></span></label>
+    </div>
+    <label class="campo" id="hora-box" hidden>Por volta de que horas?
+     <select id="hora-depois"><option>9h</option><option>9h30</option><option selected>10h</option><option>10h30</option><option>11h</option></select>
+    </label>
+   </div>
+   <div class="passo">
+    <span><i>3</i>Quem vai?</span>
+    <div class="pessoas">
+     <div class="pes"><div><b>Adultos</b><small>valor inteiro</small></div><div class="cont" data-k="ad"><button type="button" data-d="-1" aria-label="Menos um adulto">−</button><output aria-live="polite">2</output><button type="button" data-d="1" aria-label="Mais um adulto">+</button></div></div>
+     <div class="pes"><div><b>Crianças de 6 a 10 anos</b><small>pagam meia</small></div><div class="cont" data-k="c6"><button type="button" data-d="-1" aria-label="Menos uma criança de 6 a 10 anos">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Mais uma criança de 6 a 10 anos">+</button></div></div>
+     <div class="pes"><div><b>Crianças até 5 anos</b><small>não pagam</small></div><div class="cont" data-k="c0"><button type="button" data-d="-1" aria-label="Menos uma criança até 5 anos">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Mais uma criança até 5 anos">+</button></div></div>
+     <div class="pes"><div><b>Bariátricos com carteirinha</b><small>pagam meia</small></div><div class="cont" data-k="ba"><button type="button" data-d="-1" aria-label="Menos um bariátrico">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Mais um bariátrico">+</button></div></div>
+    </div>
+   </div>
+   <label class="campo">Seu nome<input type="text" id="sab-nome" autocomplete="name" placeholder="Para a reserva"></label>
+   <div class="conta" style="margin-top:20px"><span id="sab-resumo">2 pessoas</span><strong id="sab-total">R$ 109,80</strong></div>
+   <p class="nota">Estimativa pelo valor de R$ 54,90 por pessoa divulgado no Instagram da casa em novembro de 2026. A Douce confirma o valor e a mesa pelo WhatsApp.</p>
+   <button type="submit" class="btn b3 enviar" id="sab-btn">{{WA}}Pedir a reserva no WhatsApp</button>
+   <p class="aviso" data-wn>Prévia: o WhatsApp da Douce ainda não foi ligado ao site, então o WhatsApp vai pedir para você escolher o contato.</p>
+  </form>
+ </div>
+</section>
+<div class="renda" style="--cima:var(--choco);--baixo:var(--creme)" aria-hidden="true"></div>
+
+<section class="enc" id="encomenda">
+ <div class="w">
+  <div class="cab" data-rv>
+   <span class="k">Encomendas</span>
+   <h2>Carolinas e bolos para o seu dia</h2>
+   <p>Aniversário, café da firma, visita na casa da mãe. Diga quantas carolinas, escolha os bolos do cardápio e a data. O pedido chega pronto no WhatsApp da Douce, que responde com os valores e confirma.</p>
+  </div>
+  <div class="grade">
+   <form id="enc" novalidate>
+    <div class="bloco">
+     <h3>{{CAROL}}Carolinas</h3>
+     <div class="linha">
+      <p>Quantas unidades?</p>
+      <div class="cont" data-k="car"><button type="button" data-d="-1" aria-label="Menos uma carolina">−</button><output aria-live="polite">6</output><button type="button" data-d="1" aria-label="Mais uma carolina">+</button></div>
+     </div>
+     <div class="horas" style="margin-top:16px">
+      <label class="opc"><input type="radio" name="sabor" value="casa" checked><span><b>Deixo os sabores com a casa</b><small>A Douce monta a caixa com os sabores que tiver.</small></span></label>
+      <label class="opc"><input type="radio" name="sabor" value="eu"><span><b>Quero escolher os sabores</b><small>Escreva do seu jeito, a casa confirma o que tem.</small></span></label>
+     </div>
+     <label class="campo" id="sabores-box" hidden>Quais sabores?<textarea id="sabores" placeholder="Ex.: metade de coco, metade de nozes"></textarea></label>
+    </div>
+    <div class="bloco">
+     <h3>{{BOLO}}Bolos do cardápio</h3>
+     <div class="bolos">
+      <label><input type="checkbox" name="bolo" value="Bolo Mousse de Chocolate">Bolo Mousse de Chocolate</label>
+      <label><input type="checkbox" name="bolo" value="Bolo Prestígio">Bolo Prestígio</label>
+      <label><input type="checkbox" name="bolo" value="Bolo Choco Ninho">Bolo Choco Ninho</label>
+      <label><input type="checkbox" name="bolo" value="Supreme de Carolinas">Supreme de Carolinas</label>
+     </div>
+    </div>
+    <div class="bloco">
+     <div class="dois">
+      <label class="campo">Para quando?<input type="date" id="enc-data"></label>
+      <label class="campo">Como prefere?<select id="enc-modo"><option value="retirar">Retiro na Rua Bélgica, 18</option><option value="entrega">Quero saber da entrega</option></select></label>
+     </div>
+     <label class="campo" style="margin-top:12px">Seu nome<input type="text" id="enc-nome" autocomplete="name"></label>
+     <label class="campo" style="margin-top:12px">Alguma observação?<textarea id="enc-obs" placeholder="Ex.: é para um aniversário, quero escrever um recado"></textarea></label>
+    </div>
+   </form>
+   <aside class="comanda" aria-label="Resumo da encomenda">
+    <div class="ticket">
+     <div class="tt">{{MARCA}}<div><b>Sua encomenda</b><small>Rua Bélgica, 18 · Santo André</small></div></div>
+     <dl id="resumo"></dl>
+    </div>
+    <button type="button" class="btn b3 enviar" id="enc-btn">{{WA}}Enviar pelo WhatsApp</button>
+    <p class="erro" id="enc-erro" hidden>Escolha carolinas ou pelo menos um bolo.</p>
+    <p class="aviso" data-wn>Prévia: o WhatsApp da Douce ainda não foi ligado ao site, então o WhatsApp vai pedir para você escolher o contato.</p>
+    <p class="ifood">Quer para agora? A Douce também está no <a href="https://www.ifood.com.br/delivery/santo-andre-sp/douce-douce-parque-das-nacoes/ea9d33b0-6a3b-4b69-94e7-85dec7e2d76c" target="_blank" rel="noopener" data-t="ifood">iFood</a>.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+<div class="renda" style="--cima:var(--creme);--baixo:var(--rosa-claro)" aria-hidden="true"></div>
+
+<section class="zig">
+ <div class="w" data-rv>
+  <span class="bf">{{BF}}</span>
+  <span class="k" style="display:block;margin-top:8px">Receita de família</span>
+  <h2>Aqui, bolo farofa se chama Bolo Zig</h2>
+  <p>É uma homenagem à avó da família, a Zig, que tem 86 anos. É aquele bolo que tem gosto de infância: comido quente, queimando o céu da boca, e no dia seguinte gelado, direto da geladeira.</p>
+  <p>Esse jeito de casa de vó é o que a Douce leva para a cafeteria, da carolina ao café de sábado.</p>
+ </div>
+</section>
+<div class="renda" style="--cima:var(--rosa-claro);--baixo:var(--renda)" aria-hidden="true"></div>
+
+<section class="onde" id="onde">
+ <div class="w">
+  <div data-rv>
+   <span class="k">Onde fica</span>
+   <h2>A casinha da Rua Bélgica</h2>
+   <p class="end"><b>Rua Bélgica, 18</b>Parque das Nações, Santo André/SP<br>CEP 09210-030</p>
+   <div class="botoes">
+    <a class="btn b1" href="https://www.google.com/maps/search/?api=1&amp;query=Douce+Douce+Gourmet+Rua+B%C3%A9lgica+18+Santo+Andr%C3%A9" target="_blank" rel="noopener" data-t="maps">{{PIN}}Google Maps</a>
+    <a class="btn b2" href="https://waze.com/ul?q=Rua%20B%C3%A9lgica%2018%20Santo%20Andr%C3%A9&amp;navigate=yes" target="_blank" rel="noopener" data-t="waze">Waze</a>
+    <a class="btn b2" href="tel:+551128667506" data-t="tel">{{TEL}}(11) 2866-7506</a>
+   </div>
+   <div class="prova">
+    <span class="n">4,7</span>
+    <div><span class="st">{{STAR}}{{STAR}}{{STAR}}{{STAR}}<span class="meia">{{STAR}}</span></span><small>Nota da Douce Douce no Google</small></div>
+   </div>
+  </div>
+  <div class="semana" data-rv>
+   <table class="horario">
+    <caption class="k" style="text-align:left;padding-bottom:8px">Horários</caption>
+    <tr><th scope="row">Segunda a sábado</th><td>7h30 às 19h</td></tr>
+    <tr><th scope="row">Café colonial</th><td>Sábados e feriados, 8h às 12h</td></tr>
+    <tr><th scope="row">Domingo</th><td>Café colonial só em datas especiais</td></tr>
+   </table>
+   <h3>De segunda a sexta</h3>
+   <p>Café da manhã à la carte: pães na chapa, croissant, pães de fermentação natural, ovos mexidos e pães de cebola recheados, além das carolinas e dos bolos.</p>
+   <div class="botoes">
+    <a class="btn b2" href="https://www.instagram.com/doucedoucegourmet/" target="_blank" rel="noopener" data-t="instagram">{{IG}}@doucedoucegourmet</a>
+   </div>
+  </div>
+  <figure class="casinha" data-rv style="margin:0">
+   <img src="img/buganvilia.jpg" width="360" height="360" alt="Parede de buganvílias cor-de-rosa dentro da Douce">
+   <p>A parede de buganvílias da casinha.</p>
+  </figure>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="w">
+  <div class="top">
+   {{MARCA_CREME}}
+   <p>Douce Douce, carolinaria, cafeteria e confeitaria. Rua Bélgica, 18, Parque das Nações, Santo André/SP. Telefone <a href="tel:+551128667506">(11) 2866-7506</a>. Instagram <a href="https://www.instagram.com/doucedoucegourmet/" target="_blank" rel="noopener">@doucedoucegourmet</a>.</p>
+  </div>
+  <div class="bx"><span>© 2026 Douce Douce · Santo André/SP</span><span>Site desenvolvido por <a href="https://www.instagram.com/sentiero.ai/" target="_blank" rel="noopener">Sentiero AI</a></span></div>
+ </div>
+</footer>
+
+<div class="barra">
+ <a class="btn b2" href="#sabado" data-t="barra_sabado">{{XICARA}}Sábado</a>
+ <a class="btn b1" href="#encomenda" data-t="barra_encomenda">{{CAROL}}Encomendar</a>
+</div>
+
+<script>
+(function(){"use strict";
+// CONFIGURAÇÃO: WhatsApp da Douce com DDI+DDD, só números (ex.: "5511999999999"). Vazio na prévia.
+// O telefone público da casa é o fixo (11) 2866-7506; confirmar com a dona qual número atende o WhatsApp.
+var WHATSAPP_NUMBER = "";
+var PRECO = 54.90; // valor fixo por pessoa do café colonial, divulgado no Instagram em 06/11/2026
+
+function $(s,c){return (c||document).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
+function wa(t){return "https://wa.me/"+WHATSAPP_NUMBER+(t?"?text="+encodeURIComponent(t):"")}
+function track(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}))}catch(x){}}
+function abrir(t,ev,p){track(ev,p);window.open(wa(t),"_blank","noopener")}
+function brl(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}).replace(/ /g," ")}
+if(WHATSAPP_NUMBER)$$("[data-wn]").forEach(function(e){e.hidden=true});
+
+/* data e hora em São Paulo */
+var TZ="America/Sao_Paulo";
+function agoraSP(){
+ var p={};new Intl.DateTimeFormat("en-US",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",weekday:"short",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var dias={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+ return {y:+p.year,m:+p.month,d:+p.day,dow:dias[p.weekday],min:(+p.hour)*60+(+p.minute)};
+}
+var A=agoraSP();
+function dia(off){return new Date(Date.UTC(A.y,A.m-1,A.d+off,12))}
+function dm(d){return String(d.getUTCDate()).padStart(2,"0")+"/"+String(d.getUTCMonth()+1).padStart(2,"0")}
+function iso(d){return d.toISOString().slice(0,10)}
+var SEM=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+
+/* faixa do dia */
+(function(){
+ var t,on=false,m=A.min,d=A.dow;
+ if(d===0){t="Hoje é domingo. A Douce abre de segunda a sábado, das 7h30 às 19h."}
+ else if(d===6){
+  if(m<480){t="Hoje é sábado: café colonial das 8h às 12h."}
+  else if(m<720){on=true;t="Café colonial servido agora, até as 12h. A casa fica aberta até as 19h."}
+  else if(m<1140){on=true;t="Aberto agora, até as 19h. O café colonial volta no próximo sábado, às 8h."}
+  else{t="Fechado agora. Segunda a Douce abre às 7h30."}
+ } else {
+  if(m<450){t="Hoje a Douce abre às 7h30, com café da manhã à la carte."}
+  else if(m<1140){on=true;t="Aberto agora, até as 19h. Café da manhã à la carte desde as 7h30."}
+  else{t=d===5?"Fechado agora. Amanhã é sábado: café colonial das 8h às 12h.":"Fechado agora. Amanhã a Douce abre às 7h30."}
+ }
+ $("#hoje").textContent=t; if(!on)$("#hoje-luz").classList.add("off");
+})();
+
+/* contadores */
+var N={ad:2,c6:0,c0:0,ba:0,car:6};
+var LIM={ad:[0,40],c6:[0,30],c0:[0,30],ba:[0,20],car:[0,300]};
+$$(".cont").forEach(function(c){
+ var k=c.getAttribute("data-k");
+ $$("button",c).forEach(function(b){b.addEventListener("click",function(){
+  var passo=k==="car"&&N.car>=12?6:1;
+  var v=N[k]+(+b.getAttribute("data-d"))*passo;
+  N[k]=Math.max(LIM[k][0],Math.min(LIM[k][1],v));
+  $("output",c).textContent=N[k];
+  if(k==="car")resumo();else conta();
+ })});
+});
+
+/* sábado: próximos sábados */
+var escolha=null;
+(function(){
+ var box=$("#sabados"),ate=(6-A.dow+7)%7;
+ if(ate===0&&A.min>=480)ate=7; // sábado já começou: oferece a partir do próximo
+ for(var i=0;i<4;i++){
+  var d=dia(ate+i*7),b=document.createElement("button");
+  b.type="button";b.className="chip";b.setAttribute("aria-pressed",i===0?"true":"false");
+  b.dataset.v="sábado, "+dm(d);
+  b.innerHTML="Sáb "+dm(d)+"<small>"+(i===0?(ate===0?"hoje":ate===7?"daqui a uma semana":"este sábado"):"")+"</small>";
+  if(i===0)escolha=b.dataset.v;
+  box.appendChild(b);
+ }
+ var o=document.createElement("button");o.type="button";o.className="chip";o.setAttribute("aria-pressed","false");o.dataset.v="outra";o.innerHTML="Feriado<small>outra data</small>";box.appendChild(o);
+ $("#outra-data").min=iso(dia(0));
+ box.addEventListener("click",function(e){
+  var b=e.target.closest(".chip");if(!b)return;
+  $$(".chip",box).forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+  escolha=b.dataset.v;$("#outra-box").hidden=escolha!=="outra";
+ });
+})();
+$$("input[name=hora]").forEach(function(r){r.addEventListener("change",function(){
+ var tarde=$("input[name=hora]:checked").value==="depois";
+ $("#hora-box").hidden=!tarde;
+ $("#sab-btn").lastChild.textContent=tarde?"Perguntar se tem mesa no WhatsApp":"Pedir a reserva no WhatsApp";
+})});
+function plural(n,s,p){return n+" "+(n===1?s:p)}
+function conta(){
+ var tot=N.ad*PRECO+(N.c6+N.ba)*PRECO/2,pes=N.ad+N.c6+N.c0+N.ba;
+ $("#sab-total").textContent=brl(tot);
+ $("#sab-resumo").textContent=plural(pes,"pessoa","pessoas")+(N.c0?", "+plural(N.c0,"não paga","não pagam"):"");
+ return {tot:tot,pes:pes};
+}
+conta();
+$("#plano").addEventListener("submit",function(e){
+ e.preventDefault();
+ var c=conta();
+ if(!c.pes){$("#sab-resumo").textContent="Conte quem vai";return}
+ var data=escolha;
+ if(data==="outra"){var v=$("#outra-data").value;if(!v){$("#outra-data").focus();return}var p=v.split("-");data=SEM[new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12)).getUTCDay()]+", "+p[2]+"/"+p[1]}
+ var tarde=$("input[name=hora]:checked").value==="depois";
+ var quem=[];
+ if(N.ad)quem.push(plural(N.ad,"adulto","adultos"));
+ if(N.c6)quem.push(plural(N.c6,"criança de 6 a 10 anos","crianças de 6 a 10 anos"));
+ if(N.c0)quem.push(plural(N.c0,"criança até 5 anos","crianças até 5 anos"));
+ if(N.ba)quem.push(plural(N.ba,"bariátrico com carteirinha","bariátricos com carteirinha"));
+ var nome=$("#sab-nome").value.trim();
+ var t="Olá, Douce Douce! "+(tarde?"Queremos ir ao café colonial sem reserva.":"Quero reservar o café colonial no primeiro horário.")+
+  "\nData: "+data+
+  "\nHorário: "+(tarde?"por volta das "+$("#hora-depois").value:"8h")+
+  "\nPessoas: "+quem.join(", ")+
+  "\nEstimativa pelo site: "+brl(c.tot)+
+  (nome?"\nNome: "+nome:"")+
+  "\n"+(tarde?"Vocês acham que vai ter mesa nesse horário?":"Pode confirmar a reserva?");
+ abrir(t,"reserva_sabado",{pessoas:c.pes,tarde:tarde});
+});
+
+/* encomenda */
+$$("input[name=sabor]").forEach(function(r){r.addEventListener("change",function(){$("#sabores-box").hidden=$("input[name=sabor]:checked").value!=="eu";resumo()})});
+$("#enc-data").min=iso(dia(0));
+["#sabores","#enc-data","#enc-modo","#enc-nome","#enc-obs"].forEach(function(s){$(s).addEventListener("input",resumo)});
+$$("input[name=bolo]").forEach(function(c){c.addEventListener("change",resumo)});
+function dados(){
+ var bolos=$$("input[name=bolo]:checked").map(function(c){return c.value});
+ var eu=$("input[name=sabor]:checked").value==="eu",sab=$("#sabores").value.trim();
+ var dv=$("#enc-data").value,quando="a combinar";
+ if(dv){var p=dv.split("-");quando=SEM[new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12)).getUTCDay()]+", "+p[2]+"/"+p[1]}
+ return {car:N.car,sab:N.car?(eu?(sab||"vou escolher"):"deixo com a casa"):"",bolos:bolos,quando:quando,
+  modo:$("#enc-modo").value==="retirar"?"Retiro na Rua Bélgica, 18":"Quero saber da entrega",
+  nome:$("#enc-nome").value.trim(),obs:$("#enc-obs").value.trim()};
+}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function resumo(){
+ var d=dados(),h="";
+ h+="<div><dt>Carolinas</dt><dd>"+(d.car?plural(d.car,"unidade","unidades")+"<br><span class=vazio>Sabores: "+esc(d.sab)+"</span>":"<span class=vazio>nenhuma</span>")+"</dd></div>";
+ h+="<div><dt>Bolos</dt><dd>"+(d.bolos.length?esc(d.bolos.join(", ")):"<span class=vazio>nenhum</span>")+"</dd></div>";
+ h+="<div><dt>Para</dt><dd>"+esc(d.quando)+"</dd></div>";
+ h+="<div><dt>Como</dt><dd>"+esc(d.modo)+"</dd></div>";
+ if(d.nome)h+="<div><dt>Nome</dt><dd>"+esc(d.nome)+"</dd></div>";
+ if(d.obs)h+="<div><dt>Observação</dt><dd>"+esc(d.obs)+"</dd></div>";
+ $("#resumo").innerHTML=h;
+ $("#enc-erro").hidden=true;
+}
+resumo();
+$("#enc-btn").addEventListener("click",function(){
+ var d=dados();
+ if(!d.car&&!d.bolos.length){$("#enc-erro").hidden=false;return}
+ var t="Olá, Douce Douce! Quero fazer uma encomenda."+
+  (d.car?"\nCarolinas: "+plural(d.car,"unidade","unidades")+"\nSabores: "+d.sab:"")+
+  (d.bolos.length?"\nBolos: "+d.bolos.join(", "):"")+
+  "\nPara: "+d.quando+
+  "\n"+d.modo+
+  (d.nome?"\nNome: "+d.nome:"")+
+  (d.obs?"\nObservação: "+d.obs:"")+
+  "\nPode me passar os valores e confirmar?";
+ abrir(t,"encomenda",{carolinas:d.car,bolos:d.bolos.length});
+});
+
+/* atalhos e eventos */
+$$("[data-t]").forEach(function(a){a.addEventListener("click",function(){track("clique",{alvo:a.getAttribute("data-t")})})});
+
+/* aparecer ao rolar */
+var rv=$$("[data-rv]");
+if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches){rv.forEach(function(e){e.classList.add("in")})}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px"});rv.forEach(function(e){io.observe(e)})}
+})();
+</script>
+</body>
+</html>
